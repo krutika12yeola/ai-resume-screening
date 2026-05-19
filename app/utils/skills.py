@@ -9,6 +9,8 @@ skills=[
 "machine learning",
 "django",
 "flask",
-"fastapi"
-
+"fastapi",
+"nodejs",
+"nlp",
+"deep learning"
 ]
